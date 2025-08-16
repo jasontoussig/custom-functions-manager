@@ -1,5 +1,5 @@
 === Custom Functions Manager ===
-Contributors: your-username
+Contributors: Jason Toussig
 Tags: functions, admin, custom code, snippets
 Requires at least: 5.0
 Tested up to: 6.5
