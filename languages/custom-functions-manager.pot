@@ -1,0 +1,62 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: Custom Functions Manager 2.0.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/custom-functions-manager\n"
+"POT-Creation-Date: 2025-08-16 00:00+0000\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: GitHub Copilot\n"
+"X-Domain: custom-functions-manager\n"
+
+#: custom-functions.php:27
+msgid "Custom Functions"
+msgstr ""
+
+#: custom-functions.php:28
+msgid "Custom Functions"
+msgstr ""
+
+#: custom-functions.php:49
+msgid "Custom Functions Manager"
+msgstr ""
+
+#: custom-functions.php:51
+msgid "Important:"
+msgstr ""
+
+#: custom-functions.php:51
+msgid "All functions added here will work exactly as they would in your theme's functions.php file."
+msgstr ""
+
+#: custom-functions.php:52
+msgid "Warning:"
+msgstr ""
+
+#: custom-functions.php:52
+msgid "This plugin executes custom PHP code using eval(). Malicious or incorrect code can break your site or create security vulnerabilities. Only add code you fully trust and understand. Always test on a staging site first."
+msgstr ""
+
+#: custom-functions.php:56
+msgid "Save Functions"
+msgstr ""
+
+#: custom-functions.php:90
+msgid "Security check failed."
+msgstr ""
+
+#: custom-functions.php:93
+msgid "Permission denied."
+msgstr ""
+
+#: custom-functions.php:96
+msgid "No functions provided."
+msgstr ""
+
+#: custom-functions.php:101
+msgid "No changes made."
+msgstr ""
+
+#: custom-functions.php:104
+msgid "Functions saved successfully!"
+msgstr ""

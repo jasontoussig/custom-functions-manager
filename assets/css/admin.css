@@ -1,0 +1,100 @@
+/*
+ * admin.css - Custom Functions Manager
+ *
+ * Copyright (C) 2025 Your Name (https://github.com/your-username)
+ *
+ * This file is part of Custom Functions Manager.
+ *
+ * Custom Functions Manager is free software: you can redistribute it and/or modify
+ * it under the terms of the GNU General Public License as published by
+ * the Free Software Foundation, either version 2 of the License, or
+ * (at your option) any later version.
+ *
+ * This program is distributed in the hope that it will be useful,
+ * but WITHOUT ANY WARRANTY; without even the implied warranty of
+ * MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
+ * GNU General Public License for more details.
+ *
+ * You should have received a copy of the GNU General Public License
+ * along with this program.  If not, see <https://www.gnu.org/licenses/>.
+ */
+
+.cfm-notice {
+    background: #fff;
+    border-left: 4px solid #0073aa;
+    padding: 12px 15px;
+    margin: 20px 0;
+    box-shadow: 0 1px 1px rgba(0,0,0,.04);
+}
+
+.cfm-notice p {
+    margin: 0;
+    color: #444;
+}
+
+.cfm-editor-container {
+    background: #fff;
+    border: 1px solid #ccd0d4;
+    border-radius: 4px;
+    margin: 20px 0;
+    box-shadow: 0 1px 1px rgba(0,0,0,.04);
+}
+
+.cfm-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 20px;
+    border-bottom: 1px solid #ccd0d4;
+    background: #f9f9f9;
+}
+
+.cfm-header h2 {
+    margin: 0;
+    font-size: 18px;
+    color: #23282d;
+}
+
+.cfm-actions {
+    display: flex;
+    gap: 10px;
+}
+
+.cfm-actions .button {
+    min-width: 120px;
+}
+
+#editor {
+    width: 100%;
+    min-height: 400px;
+    border: none;
+    font-family: 'Monaco', 'Menlo', 'Ubuntu Mono', monospace;
+    font-size: 14px;
+    line-height: 1.4;
+}
+
+#status {
+    padding: 15px 20px;
+    border-top: 1px solid #ccd0d4;
+}
+
+#status .notice {
+    margin: 0;
+}
+
+.cfm-actions .button:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+#status .notice-success {
+    border-left-color: #46b450;
+}
+
+#status .notice-error {
+    border-left-color: #dc3232;
+}
+
+#status .notice-info {
+    border-left-color: #00a0d2;
+} 
